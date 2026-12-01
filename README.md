@@ -1,5 +1,7 @@
 # Agent skills from Jane Street
 
+> This fork preserves Jane Street's original skill in [`socratic-tutor`](socratic-tutor/) and maintains an independently editable variant in [`socratic-tutor-custom`](socratic-tutor-custom/). The custom skill's changes are tracked in this repository's commit history.
+
 A collection of skills for AI agents and chatbots.
 Each skill is a directory containing a `SKILL.md` file
 with instructions for the agent.
